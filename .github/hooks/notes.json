@@ -1,0 +1,1 @@
+{"version":1,"hooks":{"agentStop":[{"type":"command","bash":"python3 .github/hooks/notes.py","timeoutSec":30}]}}
