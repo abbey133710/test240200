@@ -1,1 +1,0 @@
-{"version":1,"hooks":{"agentStop":[{"type":"command","bash":"bash .github/hooks/probe.sh","timeoutSec":30}]}}
